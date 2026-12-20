@@ -25,7 +25,7 @@ Unit profiles remain authoritative for each unit's mandate. This document is aut
 
 ## 3. Workflow 1 — Data and Privacy Review Gate
 
-**Path:** `DPU` DUA / SRAT / DAAF → `PCU` PITA → executive sign-off
+**Path:** `DPU` DUA / SRAT / DAAF → `PCU` PITA → CIO and CISO signatures
 
 **Purpose:** Prevent a project or data use from proceeding until data-use, risk, privacy, and executive authorization conditions are satisfied.
 
@@ -37,10 +37,10 @@ Unit profiles remain authoritative for each unit's mandate. This document is aut
 | 4 | `DPU` | Prepare the DAAF and hand privacy assessment to `PCU` | DAAF draft and PITA handoff |
 | 5 | `PCU` | Complete the PITA and record privacy conditions | PITA result |
 | 6 | `DPU` / `PCU` | Assemble the authorization package | Complete DAAF package |
-| 7 | CIO or `[ROLE-CISO]`, as defined office-side | Provide executive sign-off or withhold it | Authorization or hold |
+| 7 | `[ROLE-CIO]` and `[ROLE-CISO]` | Each reviews and signs the DAAF. Hold project work if either signature is missing. | Both signatures recorded or project on hold |
 | 8 | `DPU` | Notify the project that work may proceed or must wait | Start authorization or hold notice |
 
-A project does not proceed without required DAAF executive sign-off. `RnC` may later use residual risk from this gate on an application or project risk record.
+Project work may proceed through this gate only after both signatures are recorded. The CIO represents IT business leadership and the CISO represents information security. `RnC` may later use residual risk from this gate on an application or project risk record.
 
 `[LOCAL_CONTEXT: active DUA, SRAT, PITA, and DAAF cases]`
 

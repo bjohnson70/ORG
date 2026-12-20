@@ -28,6 +28,7 @@ The model is organized by function, purpose, and cross-unit coordination. Actual
 | Token | Functional meaning |
 | --- | --- |
 | `[ROLE-CISO]` | Accountable executive for the ISO and enterprise information security |
+| `[ROLE-CIO]` | Chief Information Officer and IT business approver for the DAAF |
 | `[ROLE-CAIO]` | Chief AI Officer; wider leadership remit extends beyond the technical AI unit |
 | `[ROLE-PILLAR-LEAD]` | Optional pillar-level manager between executive leadership and unit supervisors |
 | `[ROLE-UNIT-SUPERVISOR]` | Supervisor of a functional unit |
@@ -56,7 +57,7 @@ The Administrative Security Pillar covers recoverability, risk and compliance, p
 | `TRU` | Technical Recovery Unit | Enterprise application recoverability, ISSP stewardship, classifications, recovery instructions, tabletop exercises, and the approved software/hardware procurement gate |
 | `RnC` | Risk and Compliance Unit | IT audit and assessment lead contact, partner-entity compliance oversight, application risk registers, and CAP evidence verification |
 | `PCU` | Privacy Coordination Unit | PITAs, breach reporting and partner-notification oversight, security and privacy policy, contract review, and security-office budgeting |
-| `DPU` | Data Protection Unit | DUA review, initial SRAT, PITA handoff to `PCU`, and DAAF management requiring executive sign-off |
+| `DPU` | Data Protection Unit | DUA review, initial SRAT, PITA handoff to `PCU`, and DAAF management requiring both `[ROLE-CIO]` and `[ROLE-CISO]` signatures |
 
 Unit profiles:
 
@@ -96,6 +97,7 @@ Profile: [`units/AIS_ARTIFICIAL_INTELLIGENCE_SECURITY.md`](../units/AIS_ARTIFICI
 ```mermaid
 flowchart TB
   subgraph EXEC["Executive Leadership"]
+    CIO["[ROLE-CIO]"]
     CISO["[ROLE-CISO]"]
     CAIO["[ROLE-CAIO]"]
     PLEAD["Optional [ROLE-PILLAR-LEAD]"]
@@ -123,7 +125,8 @@ flowchart TB
   PLEAD --> TECH
 
   DPU -->|"DUA / SRAT / DAAF"| PCU
-  PCU -->|"PITA and executive sign-off path"| CISO
+  PCU -->|"DAAF approval package"| CIO
+  PCU -->|"DAAF approval package"| CISO
   TRU <-->|"ISSP stewardship and joint assessment"| RNC
   RNC <-->|"audit coordination and CAP verification"| CUST
   SOU -->|"potential privacy breach"| PCU
@@ -140,7 +143,7 @@ flowchart TB
 
 Primary coordination links:
 
-1. `DPU` to `PCU` for data-use, initial risk, and privacy assessment handoff, then executive sign-off.
+1. `DPU` to `PCU` for data-use, initial risk, and privacy assessment handoff, then both CIO and CISO signatures before project work proceeds.
 2. `TRU` with `RnC` for ISSP stewardship, joint application assessment, and risk-register alignment.
 3. `RnC` with `[ROLE-CUSTODIAN]` for audit coordination and CAP evidence verification.
 4. `SOU` to `PCU` for potential privacy-breach handling; `SOU` with `VMU` and `SAE` for detection, remediation, architecture, and IAM.

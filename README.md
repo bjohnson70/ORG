@@ -47,7 +47,7 @@ Where those facts are needed for planning, the documents provide `[LOCAL_CONTEXT
 
 | Layer | Components |
 | --- | --- |
-| Executive Leadership | `[ROLE-CISO]`, `[ROLE-CAIO]`; optional `[ROLE-PILLAR-LEAD]` management layer |
+| Executive Leadership | `[ROLE-CIO]`, `[ROLE-CISO]`, `[ROLE-CAIO]`; optional `[ROLE-PILLAR-LEAD]` management layer |
 | Administrative Security Pillar | `TRU`, `RnC`, `PCU`, `DPU` |
 | Technical Security Pillar | `SAE`, `SOU`, `VMU` |
 | Proposed Emerging Capability | `AIS` (Artificial Intelligence Security) |
@@ -80,6 +80,7 @@ The authoritative model, including the coordination diagram and generic structur
 Public documents use generic functional role tokens:
 
 - `[ROLE-CISO]` — Chief Information Security Officer
+- `[ROLE-CIO]` — Chief Information Officer, representing IT business leadership for DAAF approval
 - `[ROLE-CAIO]` — Chief AI Officer; wider leadership remit extends beyond the technical AI unit
 - `[ROLE-PILLAR-LEAD]` — optional pillar-level manager
 - `[ROLE-UNIT-SUPERVISOR]` — unit supervisor
