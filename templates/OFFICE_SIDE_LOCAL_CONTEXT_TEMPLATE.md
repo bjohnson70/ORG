@@ -36,6 +36,7 @@ Use the completed copy only in an approved work AI environment, paired with the 
 ## Executive Leadership
 
 - `[ROLE-CISO]` incumbent or acting assignment: `[LOCAL_CONTEXT: assignment]`
+- `[ROLE-CIO]` incumbent or acting assignment: `[LOCAL_CONTEXT: assignment]`
 - `[ROLE-CAIO]` incumbent or acting assignment: `[LOCAL_CONTEXT: assignment]`
 - `[ROLE-CAIO]` wider remit notes: `[LOCAL_CONTEXT: AI leadership scope beyond the technical AI unit]`
 - Pillar-level management layer in force: `[LOCAL_CONTEXT: yes/no and ROLE-PILLAR-LEAD assignments]`
@@ -71,6 +72,7 @@ Repeat the block below for `TRU`, `RnC`, `PCU`, `DPU`, `SAE`, `SOU`, `VMU`, and 
 ### Workflow 1 — Data and Privacy Review Gate
 
 - Active DUA / SRAT / PITA / DAAF cases: `[LOCAL_CONTEXT: cases]`
+- DAAF approval status by case, including CIO signature, CISO signature, and project hold status: `[LOCAL_CONTEXT: DAAF approvals]`
 - Items awaiting executive sign-off: `[LOCAL_CONTEXT: pending authorizations]`
 
 ### Workflow 2 — Application Recoverability and Risk Assurance

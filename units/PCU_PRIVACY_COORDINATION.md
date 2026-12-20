@@ -44,7 +44,7 @@ Deliverables include PITA packages, breach-reporting records, partner-notificati
 
 ## 4. Cross-Unit Handoffs
 
-- `DPU` completes DUA review, initial SRAT, and DAAF preparation, then hands privacy assessment to `PCU`. `PCU` completes the PITA path before executive sign-off.
+- `DPU` completes DUA review, initial SRAT, and DAAF preparation, then hands privacy assessment to `PCU`. `PCU` completes the PITA path before the CIO and CISO sign the DAAF. Both signatures are required before project work proceeds.
 - `SOU` escalates potential privacy breaches to `PCU`. `PCU` owns breach reporting and partner-notification oversight.
 - `PCU` supplies privacy, contract, and fiscal input to the new security or AI capability adoption gate.
 - `PCU` coordinates with `RnC` when privacy findings intersect audits, CAPs, or partner compliance.

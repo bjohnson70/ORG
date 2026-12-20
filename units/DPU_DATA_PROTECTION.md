@@ -13,7 +13,7 @@ last_updated: 2026-12-20
 
 The Data Protection Unit (`DPU`) governs data-use authorization for `[ORGANIZATION]`. It reviews Data Use Agreements (DUAs), performs the initial Security Risk and Threat Analysis (SRAT), hands privacy assessment work to `PCU`, and manages the Data Assessment and Authorization Form (DAAF).
 
-A DAAF requires executive sign-off, including CIO or `[ROLE-CISO]` authorization as defined office-side, before a project proceeds.
+Both the Chief Information Officer (`[ROLE-CIO]`) and the Chief Information Security Officer (`[ROLE-CISO]`) must sign the DAAF before project work can proceed. The CIO represents IT business leadership and the CISO represents information security.
 
 An optional structural boundary exists: technical architecture or SIEM engineering functions may align with `SAE` rather than remain inside `DPU`. That realignment is a generic architectural option. Current placement stays office-side.
 
@@ -39,12 +39,12 @@ Deliverables include DUA review notes, initial SRAT records, PITA handoff packag
 | Output | DUA review result and conditions | `PCU`, project sponsors |
 | Output | Initial SRAT | `PCU`, `RnC`, project sponsors |
 | Output | PITA handoff | `PCU` |
-| Output | DAAF package for executive sign-off | CIO or `[ROLE-CISO]` as defined office-side |
+| Output | DAAF package for executive sign-off | `[ROLE-CIO]` and `[ROLE-CISO]` (both required) |
 | Output | Authorization or hold decision communicated to the project | Project sponsors, `[ROLE-CUSTODIAN]` |
 
 ## 4. Cross-Unit Handoffs
 
-- `DPU` starts the data and privacy review gate: DUA, SRAT, and DAAF preparation, then handoff to `PCU` for PITA, then executive sign-off.
+- `DPU` starts the data and privacy review gate: DUA, SRAT, and DAAF preparation, then handoff to `PCU` for PITA, then both CIO and CISO signatures before project work proceeds.
 - `DPU` coordinates with `PCU` on privacy conditions, contract terms, and any later breach implications of an authorized data use.
 - `DPU` coordinates with `RnC` when residual data-use risk belongs on an application or project risk record.
 - `DPU` coordinates with `SAE` on technical architecture, export controls, and any optional realignment of SIEM engineering work.
